@@ -16,8 +16,12 @@ bool run_cmd(char* cmd)
 
 	cmd = args[0]; // the first token is the command
 
+	if (cmd == NULL) {
+		return false; // empty command
+	}
+	
 	//! exit command
-	if (strcmp (cmd, "exit") == 0) {
+	else if (strcmp (cmd, "exit") == 0) {
 		return true;
 	}
 

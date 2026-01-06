@@ -42,3 +42,5 @@ load_idt:
 
     # Return from the function
     ret
+
+.section .note.GNU-stack,"",@progbits
