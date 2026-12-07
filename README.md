@@ -1,4 +1,4 @@
-# CS370 Kernel
+# CS370 Kernel (Fall 2025, outdated for Fall 2026)
 
 ![alt text](image.png)
 
